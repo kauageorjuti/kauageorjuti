@@ -9,7 +9,6 @@ Estudo Engenharia da Computação e desenvolvo projetos para web e mobile. Tamb�
 | **.lau · Laura Finanças** | Aplicativo de finanças. 🔒 |
 | **Bloco** | Aplicação web com API em Node.js e banco PostgreSQL. 🔒 |
 | [**Choperia 820 · Web**](https://github.com/kauageorjuti/choperia-820-web) | Cardápio digital com pedidos para entrega e retirada, além de um painel administrativo. |
-| [**Choperia 820 · App**](https://github.com/kauageorjuti/choperia-820-app) | App Flutter com carrinho e acompanhamento de pedidos em tempo real. |
 | [**Agente de Estudo com IA**](https://github.com/kauageorjuti/agente-estudo-ia) | Gera resumos, simulados com gabarito comentado e exemplos de aplicação. |
 | [**Narcissus**](https://github.com/kauageorjuti/narcissus_site) | Site institucional responsivo feito com HTML, CSS e JavaScript. |
 
